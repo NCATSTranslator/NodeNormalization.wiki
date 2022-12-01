@@ -6,4 +6,7 @@ The tests can be run with the following command:
 ```shell
 pytest -svv tests
 ```
-Note that the tests leverage Docker, so ensure that no running instance of the NodeNormalizer is already running.
+Also ensure that there are no running instances of the NodeNormalizer in Docker.  The following should not return any results:
+```shell
+docker container ls | grep node-norm
+```
