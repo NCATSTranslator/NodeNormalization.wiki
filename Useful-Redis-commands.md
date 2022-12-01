@@ -1,4 +1,4 @@
-It is possible to observer the progress of the load opening a command line _within the container_ and issuing Redis commands.
+It is possible to observe the progress of the load opening a command line _within the container_ and issuing Redis commands.
 
 _View the number of keys loaded so far._
  ```shell
