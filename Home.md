@@ -1,5 +1,3 @@
-Welcome to the NodeNormalizer!
-
 Node normalization takes a CURIE, and returns:
 
 * The preferred CURIE for this entity
