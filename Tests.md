@@ -1,6 +1,6 @@
 ## Running the Tests
 
-NodeNormalization tests leverage Docker via [TestContainers](https://testcontainers-python.readthedocs.io/en/latest/), so having docker & docker-compose installed is a prerequisite to running the tests.
+NodeNormalization tests leverage Docker via [TestContainers](https://testcontainers-python.readthedocs.io/en/latest/), so having _docker_ & _docker-compose_ installed is a prerequisite to running the tests.
 
 The tests can be run with the following command:
 ```shell
