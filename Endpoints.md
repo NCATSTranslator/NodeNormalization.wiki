@@ -4,7 +4,7 @@ This is a POST operation that expects JSON following the TRAPI format. [See Exam
 
 An optional parameters can be used to leverage conflation:
 ```shell
-curl -X 'GET' 'http://localhost:8080/query?conflation_type=gene_protein' -H 'accept: application/json'
+curl -X 'POST' 'http://localhost:8080/query?conflation_type=gene_protein' -H 'accept: application/json'
 ```
 
 ## /asyncquery
