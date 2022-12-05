@@ -10,9 +10,16 @@ curl -X 'GET' 'http://localhost:8080/get_allowed_conflations' -H 'accept: applic
 ```
 
 ## /get_normalized_nodes
+To find the normalized/canonical versions of MESH:D014867 & NCIT:C34373, one append a list of CURIEs.
 ```shell
-curl -X 'GET' 'http://localhost:8080/get_normalized_nodes?curie=MESH:D014867&curie=NCIT:3AC34373' -H 'accept: application/json'
+curl -X 'GET' 'http://localhost:8080/get_normalized_nodes?curie=MESH%3D014867&curie=NCIT%3AC34373' -H 'accept: application/json'
 ```
+
+An optional argument can be added to leverage conflation:
+```shell
+curl -X 'GET' 'http://localhost:8080/get_normalized_nodes?curie=MESH%3D014867&curie=NCIT%3AC34373&conflation_type=gene_protein' -H 'accept: application/json'
+```
+
 
 
 ## /get_semantic_types
