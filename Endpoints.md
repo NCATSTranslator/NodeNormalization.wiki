@@ -4,12 +4,15 @@
 
 ## /get_allowed_conflations
 
-This is a simple GET endpoint that returns the list of known/used conflation types (e.g. "gene_protein").
+This is an GET operation endpoint that returns the list of known/used conflation types (e.g. "gene_protein").
 ```shell
 curl -X 'GET' 'http://localhost:8080/get_allowed_conflations' -H 'accept: application/json'
 ```
 
 ## /get_normalized_nodes
+
+This is a GET operation endpoint that returns JSON with a list of conanical CURIE identifiers.
+
 To find the normalized/canonical versions of MESH:D014867 & NCIT:C34373, one append a list of CURIEs.
 ```shell
 curl -X 'GET' 'http://localhost:8080/get_normalized_nodes?curie=MESH%3D014867&curie=NCIT%3AC34373' -H 'accept: application/json'
