@@ -2,9 +2,13 @@
 
 This is a POST operation that expects JSON following the TRAPI format. [See Example](https://github.com/TranslatorSRI/NodeNormalization/blob/master/tests/resources/basic_query.json)
 
+```shell
+curl -X 'POST' 'http://localhost:8080/query' -d @basic_query.json -H 'accept: application/json' -H 'Content-Type: application/json'
+```
+
 An optional parameters can be used to leverage conflation:
 ```shell
-curl -X 'POST' 'http://localhost:8080/query?conflation_type=gene_protein' -H 'accept: application/json'
+curl -X 'POST' 'http://localhost:8080/query?conflation_type=gene_protein' -d @basic_query.json -H 'accept: application/json' -H 'Content-Type: application/json'
 ```
 
 ## /asyncquery
