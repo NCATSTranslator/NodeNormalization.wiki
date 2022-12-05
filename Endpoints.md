@@ -1,5 +1,7 @@
 ## /query
 
+This is a POST operation that expects JSON following the TRAPI format. [](See example)
+
 ## /asyncquery
 
 ## /get_allowed_conflations
