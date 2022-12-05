@@ -2,6 +2,11 @@
 
 This is a POST operation that expects JSON following the TRAPI format. [See Example](https://github.com/TranslatorSRI/NodeNormalization/blob/master/tests/resources/basic_query.json)
 
+An optional parameters can be used to leverage conflation:
+```shell
+curl -X 'GET' 'http://localhost:8080/query?conflation_type=gene_protein' -H 'accept: application/json'
+```
+
 ## /asyncquery
 
 ## /get_allowed_conflations
