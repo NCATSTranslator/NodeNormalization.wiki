@@ -1,6 +1,6 @@
 ## /query
 
-This is a POST operation that expects JSON following the TRAPI format. (See Example)[https://github.com/TranslatorSRI/NodeNormalization/blob/master/tests/resources/basic_query.json]
+This is a POST operation that expects JSON following the TRAPI format. [See Example](https://github.com/TranslatorSRI/NodeNormalization/blob/master/tests/resources/basic_query.json)
 
 ## /asyncquery
 
